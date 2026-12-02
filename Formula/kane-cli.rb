@@ -11,6 +11,12 @@ class KaneCli < Formula
   license "Apache-2.0"
   version "0.10.14"
 
+  bottle do
+    root_url "https://github.com/LambdaTest/homebrew-kane/releases/download/kane-cli-0.10.14"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "22050764e56c807e7828b2e945a9fc6ba01fe4bc2bfd4d372db7f3b457ead6e7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "d5d6060bbd9bd76bca821927a23e06750f7b48cbfb4d9e081369f9e4bbdab4d3"
+  end
+
   depends_on "node"
 
   def install
