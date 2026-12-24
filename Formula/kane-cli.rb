@@ -6,10 +6,10 @@ require "json"
 class KaneCli < Formula
   desc "Run natural language browser tests with TestMu AI (formerly LambdaTest)"
   homepage "https://www.testmuai.com/kane-cli/"
-  url "https://registry.npmjs.org/@testmuai/kane-cli/-/kane-cli-0.10.21.tgz"
-  sha256 "602584edb51ba30166966976a304be8e63abd87e757a074e0b697d66e7cd605c"
+  url "https://registry.npmjs.org/@testmuai/kane-cli/-/kane-cli-0.10.22.tgz"
+  sha256 "eddfb3ff6fdb3e466b8f3b00dca1d1c846a25f9c492798023d0967319082570e"
   license "Apache-2.0"
-  version "0.10.21"
+  version "0.10.22"
 
   depends_on "node"
 
